@@ -1,10 +1,10 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NRI Institute of Technology</title>
-    
-
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -36,9 +36,7 @@
             font-weight: bold;
         }
 
-        nav a:hover {
-            color: #f07824;
-        }
+        nav a:hover { color: #f07824; }
 
         .banner {
             background: #05097d;
@@ -47,9 +45,7 @@
             padding: 45px 15px;
         }
 
-        .banner h2 {
-            color: #ffffff;
-        }
+        .banner h2, .contact-box h2 { color: #ffffff; }
 
         .button {
             display: inline-block;
@@ -61,15 +57,8 @@
             margin-top: 10px;
         }
 
-        .button:hover {
-            background: #a83e05;
-        }
-
-        main {
-            width: 92%;
-            max-width: 1000px;
-            margin: 25px auto;
-        }
+        .button:hover { background: #a83e05; }
+        main { width: 92%; max-width: 1000px; margin: 25px auto; }
 
         section {
             background: #ffffff;
@@ -80,25 +69,10 @@
             scroll-margin-top: 10px;
         }
 
-        h2 {
-            color: #c94f08;
-        }
-
-        .container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-        }
-
-        .card {
-            background: #fff3e9;
-            padding: 16px;
-            border-radius: 7px;
-        }
-
-        .card h3 {
-            color: #c94f08;
-        }
+        h2 { color: #c94f08; }
+        .container { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+        .card { background: #fff3e9; padding: 16px; border-radius: 7px; }
+        .card h3 { color: #c94f08; }
 
         .contact-box {
             background: #f07824;
@@ -107,77 +81,68 @@
             border-radius: 8px;
         }
 
-        .contact-box h2 {
-            color: #ffffff;
-        }  
+        footer { text-align: center; padding: 18px; }
     </style>
 </head>
-
 <body>
+    <header>
+        <img class="logo" src="file:///C:/Users/kumar/OneDrive/Pictures/Screenshots/Screenshot%202026-10-29%20191223.png" alt="NRI Institute of Technology logo">
+        <h1>NRI Institute of Technology</h1>
+        <p>Knowledge | Innovation | Excellence</p>
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#departments">Departments</a>
+            <a href="#courses">Courses</a>
+            <a href="#faculty">Faculty</a>
+            <a href="#admissions">Admissions</a>
+            <a href="#facilities">Facilities</a>
+            <a href="#events">Events</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-<header>
-    <img class="logo" src="file:///C:/Users/kumar/OneDrive/Pictures/Screenshots/Screenshot%202026-10-29%20191223.png" alt="NRI Institute of Technology logo">
-    <h1>NRI Institute of Technology</h1>
-    <p>Knowledge | Innovation | Excellence</p>
+    <div class="banner">
+        <h2>Welcome to NRI Institute of Technology</h2>
+        <p>Learn, Innovate and Build Your Future</p>
+        <a class="button" href="#admissions">Explore Admissions</a>
+        <a class="button" href="#contact">Contact Number</a>
+    </div>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#departments">Departments</a>
-        <a href="#courses">Courses</a>
-        <a href="#faculty">Faculty</a>
-        <a href="#admissions">Admissions</a>
-        <a href="#facilities">Facilities</a>
-        <a href="#events">Events</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+    <main>
+        <section id="about">
+            <h2>About Our College</h2>
+            <p>NRI Institute of Technology provides education in engineering and technology. The college focuses on academic learning, practical skills, innovation and career development.</p>
+            <p>Explore academic programs, campus facilities and student activities.</p>
+        </section>
 
-<div class="banner">
-    <h2><b>Welcome to NRI Institute of Technology</b></h2>
-    <p>Learn, Innovate and Build Your Future</p>
-    <a class="button" href="#admissions">Explore Admissions</a>
-    <a class="button" href="#contact">Contact Number</a>
-</div>
+        <section id="departments">
+            <h2>Our Departments</h2>
+            <div class="container">
+                <div class="card"><h3>CSE</h3><p>Computer Science and Engineering</p></div>
+                <div class="card"><h3>AI &amp; ML</h3><p>Artificial Intelligence and Machine Learning</p></div>
+                <div class="card"><h3>ECE</h3><p>Electronics and Communication Engineering</p></div>
+                <div class="card"><h3>EEE</h3><p>Electrical and Electronics Engineering</p></div>
+                <div class="card"><h3>MECH</h3><p>Mechanical Engineering</p></div>
+                <div class="card"><h3>CIVIL</h3><p>Civil Engineering</p></div>
+                <div class="card"><h3>IT</h3><p>Information Technology</p></div>
+                <div class="card"><h3>AI &amp; DS</h3><p>Artificial Intelligence and Data Science</p></div>
+                <div class="card"><h3>Pharmacy</h3><p>Pharmacy</p></div>
+                <div class="card"><h3>MBA</h3><p>Master of Business Administration</p></div>
+            </div>
+        </section>
 
-<main>
-
-    <section id="about">
-        <h2>About Our College</h2>
-        <p>NRI Institute of Technology provides education in engineering and technology. The college focuses on academic learning, practical skills, innovation and career development.</p>
-        <p>Explore academic programs, campus facilities and student activities.</p>
-    </section>
-
-    <section id="departments">
-        <h2>Our Departments</h2>
-        <div class="container">
-            <div class="card"><h3>CSE</h3><p>Computer Science and Engineering</p></div>
-            <div class="card"><h3>AI & ML</h3><p>Artificial Intelligence and Machine Learning</p></div>
-            <div class="card"><h3>ECE</h3><p>Electronics and Communication Engineering</p></div>
-            <div class="card"><h3>EEE</h3><p>Electrical and Electronics Engineering</p></div>
-            <div class="card"><h3>MECH</h3><p>Mechanical Engineering</p></div>
-            <div class="card"><h3>CIVIL</h3><p>Civil Engineering</p></div>
-            <div class="card"><h3>IT</h3><p>Information Technology</p></div>
-            <div class="card"><h3>AI & DS</h3><p>Artificial Intelligence and Data Science</p></div>
-            <div class="card"><h3>Pharmacy</h3><p>Pharmacy</p></div>
-            <div class="card"><h3>MBA</h3><p>Master of Business Administration</p></div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact-box">
-        <h2>Contact Us</h2>
-        <p><strong>DR. RVR NRI INSTITUTE OF TECHNOLOGY</strong><br>
-        Pothavarappadu (V), Agiripalli (M),<br>
-        Vijayawada Rural, Eluru District,<br>
-        Andhra Pradesh - 521212</p>
-        <p><strong>Phone:</strong> <a href="tel:+919640334422" style="color: #ffffff;">+91 9640 334422</a></p>
-        <p><strong>Admissions:</strong> +91 9247598461 / 62 / 63 / 64 / 65</p>
-        <p><strong>Email:</strong> <a href="mailto:info@rvrnriuniversity.edu.in" style="color: #ffffff;">info@rvrnriuniversity.edu.in</a></p>
-    </section>
-<footer>Disclaimer
-Privacy Policy
-Cookie Policy
-Copyright © 2026 Copyright 2026 - RVRNRIUNIVERSITY.EDU.IN</footer>
-</main>
+        <section id="contact" class="contact-box">
+            <h2>Contact Us</h2>
+            <p><strong>DR. RVR NRI INSTITUTE OF TECHNOLOGY</strong><br>
+                Pothavarappadu (V), Agiripalli (M),<br>
+                Vijayawada Rural, Eluru District,<br>
+                Andhra Pradesh - 521212</p>
+            <p><strong>Phone:</strong> <a href="tel:+919640334422">+91 9640 334422</a></p>
+            <p><strong>Admissions:</strong> +91 9247598461 / 62 / 63 / 64 / 65</p>
+            <p><strong>Email:</strong> <a href="mailto:info@rvrnriuniversity.edu.in">info@rvrnriuniversity.edu.in</a></p>
+        </section>
+        <footer>Disclaimer | Privacy Policy | Copyright 2026 - RVRNRIUNIVERSITY.EDU.IN</footer>
+    </main>
 </body>
 </html>
            
